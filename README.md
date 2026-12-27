@@ -1,4 +1,4 @@
-# Pass-or-fail predictor
+# Workora Task 7: AI Mini-App with a Model Report (Pass-or-fail predictor)
 
 A small web app that estimates the chance that a student passes an exam (final score 40 or more) from
 five study habits. It is a practice project built on made-up data.
